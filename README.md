@@ -1,11 +1,24 @@
-## Hi there 👋
+# Hi there 👋 I'm Lahoucine Bathoum
 
-👨‍💻 Présentation – Développeur Frontend Junior
+### 👨‍💻 Junior Frontend Developer | React.js | JavaScript
 
-Développeur Frontend Junior passionné par le développement web moderne, je conçois des interfaces dynamiques, responsives et performantes en mettant l’accent sur l’expérience utilisateur.
+Passionate about modern web development, I build responsive, interactive, and user-friendly web applications with a focus on clean code and user experience.
 
-Je maîtrise les bases solides du HTML, CSS et JavaScript, ainsi que le framework React JS, que j’utilise pour créer des applications web interactives avec une architecture claire et maintenable. J’ai également de bonnes connaissances en React Router, consommation d’APIs REST, et intégration de designs modernes.
+### 🚀 Technical Skills
 
-Curieux, motivé et en apprentissage continu, je suis capable de travailler en équipe, de m’adapter rapidement aux nouvelles technologies et de respecter les bonnes pratiques du développement frontend.
+- **Frontend:** HTML5, CSS3, JavaScript, React.js
+- **Libraries & Tools:** React Router, REST APIs, Git, GitHub
+- **Other:** Responsive Design, UI Integration, API Integration
 
-🎯 Objectif : intégrer une équipe dynamique pour développer mes compétences et contribuer à des projets web innovants.
+### 💻 Projects
+
+- 🌐 [AnimeMore](https://www.animemore.uk/) – Web platform featuring multimedia content and an AI-powered chatbot.
+
+### 🎯 Career Objective
+
+Seeking a Junior Frontend Developer opportunity where I can contribute to real-world projects, develop my technical skills, and grow as a web developer.
+
+### 📫 Connect with me
+
+- GitHub: [@lahoucinebathoum](https://github.com/lahoucinebathoum)
+- Portfolio: [animemore.uk](https://www.animemore.uk/)
